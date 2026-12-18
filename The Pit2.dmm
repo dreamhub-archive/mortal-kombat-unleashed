@@ -1,0 +1,98 @@
+"a" = (/turf/Night,/area)
+"b" = (/turf/Dungeon,/turf/Top,/area)
+"c" = (/turf/Dungeon,/mob/Fighter/Guard2,/turf/Top,/area)
+"d" = (/turf/Dungeon,/mob/Fighter/Guard,/turf/Top,/area)
+"e" = (/turf/Dungeon,/turf/Top3,/area)
+"f" = (/turf/Night,/turf/Top3,/area)
+"g" = (/turf/Dungeon,/area)
+"h" = (/turf/Dungeon2,/area)
+"i" = (/turf/Night,/turf/Top,/turf/Pull2,/area)
+"j" = (/turf/Steel,/turf/Top,/turf/Pull2,/area)
+"k" = (/turf/Night,/turf/Steel4,/turf/Top,/turf/Pull2,/area)
+"l" = (/turf/Steel,/area)
+"m" = (/turf/Night,/turf/Steel4,/area)
+"n" = (/turf/Floor2,/area)
+"o" = (/turf/Floor2,/turf/Steel4,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+bbbbbbbbbbbbbbbbbbcbbbbbbbbbbbdbbbbbbbbb
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ffffffffffffffffffffffffffffffffffffffff
+gggggggggggggggggggggggggggggggggggggggg
+gggggggggggggggggggggggggggggggggggggggg
+gggghggggggggggggggggggggggggggggggggggg
+gggggggggggggggggggggggggggggggggggggggg
+gggggggggggggggggggggggggggggggggggggggg
+iijikiiiiiiiiiiiiiiiiiiiiiiiiiiiiiikijii
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+aalamaaaaaaaaaaaaaaaaaaaaaaaaaaaaaamalaa
+nnlnonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnonlnn
+nnlnonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnonlnn
+nnlnonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnonlnn
+nnlnonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnonlnn
+nnlnonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnonlnn
+nnlnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnlnn
+nnlnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnlnn
+nnlnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnlnn
+nnlnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnlnn
+nnlnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnlnn
+nnlnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnlnn
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+"}

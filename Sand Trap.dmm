@@ -1,0 +1,31 @@
+"a" = (/turf/Desert,/area)
+"b" = (/obj/Cyrax,/turf/Desert,/area)
+"c" = (/turf/Dungeon,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaabaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaccccccccccccccccccaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaa
+"}

@@ -1,0 +1,31 @@
+"a" = (/turf/Desert,/area)
+"b" = (/turf/Dirt,/area)
+"c" = (/mob/char,/turf/Desert,/area)
+"d" = (/mob/char,/turf/Dirt,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaabaa
+aaaaaaabaaaaacaaabaaaaaa
+aaaadbaaaaaaaabaaaaababa
+aaaaabaaaaaaaaaaaabaaaaa
+aaabaaaaaababbbbbbaaaaaa
+aaabaaaaaaaabbbbbbaaaaaa
+aaababaaaaabbbdbbbbbaaaa
+aaaaaabbbbbbbbbbbbbbbaaa
+aaaaaabbbbbbbbbbbbbbbaab
+aaaacabbdbbbbbbbbbbbbaaa
+aaabaabbbbbbbbbbbbbbbbaa
+aaaaaabbbbbbbbbbbbbbbaaa
+aaaaaabbbbbbbbbbbbbbbaaa
+aaaaaaaaabaabbbdbbbaaaaa
+aaaabaaaaaaabbbbbbbaaaab
+aaaaaabaaaaabbbbbbbaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaabaaaaaaabaaaaaa
+aaabbaaaaaaaaaaaaaaaabba
+aaaaaaaaaaaabaaaaaaaaaaa
+aaaaaaaaaabaaaabaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+"}

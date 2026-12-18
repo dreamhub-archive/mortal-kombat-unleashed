@@ -1,0 +1,105 @@
+"a" = (/turf/Floor2,/area)
+"b" = (/turf/Floor2,/turf/Spike2,/area)
+"c" = (/turf/Floor2,/turf/Spikey2,/area)
+"d" = (/turf/Steel3,/turf/Corner7,/turf/Corner8,/turf/Corner6,/area)
+"e" = (/turf/Floor2,/turf/Spike2,/turf/Spikey,/area)
+"f" = (/turf/Steel3,/turf/Corner7,/turf/Corner6,/area)
+"g" = (/turf/Floor2,/turf/Spikey,/area)
+"h" = (/obj/Death_Trap/Wall_Spike,/turf/Floor2,/area)
+"i" = (/turf/Steel,/turf/Corner7,/turf/Corner6,/area)
+"j" = (/turf/Floor2,/obj/Death_Trap/Wall_Spike,/turf/Spike2,/area)
+"k" = (/turf/Steel3,/turf/Corner7,/turf/Corner6,/turf/Corner8,/area)
+"l" = (/turf/Dungeon,/turf/Top1,/turf/Top,/turf/Top1,/turf/Corner,/area)
+"m" = (/turf/Dungeon,/turf/Top,/area)
+"n" = (/turf/Dungeon,/mob/Fighter/Guard,/turf/Top,/area)
+"o" = (/turf/Dungeon,/mob/Fighter/Guard2,/turf/Top,/area)
+"p" = (/turf/Dungeon,/turf/Top2,/turf/Top,/turf/Top2,/turf/Corner,/area)
+"q" = (/turf/Floor2,/turf/Spike2,/turf/Spikey2,/area)
+"r" = (/turf/Dungeon,/turf/Top1,/area)
+"s" = (/turf/Dungeon,/area)
+"t" = (/turf/Dungeon,/turf/Top2,/area)
+"u" = (/obj/Spawn/Royal_Taraka_Spawn,/turf/Dungeon,/area)
+"v" = (/obj/Spawn/Taraka_Spawn,/turf/Dungeon,/area)
+"w" = (/obj/Spawn/Taraka_Warrior_Spawn,/mob/Fighter/Royal_Taraka,/turf/Dungeon,/area)
+"x" = (/mob/Fighter/Taraka,/turf/Dungeon,/area)
+"y" = (/mob/Fighter/Taraka_Warrior,/turf/Dungeon,/area)
+"z" = (/turf/Dungeon2,/area)
+"A" = (/mob/Fighter/Royal_Taraka,/turf/Dungeon,/area)
+"B" = (/mob/Fighter/Guard,/turf/Dungeon,/area)
+"C" = (/mob/Fighter/Guard2,/turf/Dungeon,/area)
+"D" = (/turf/Dungeon,/turf/Top1,/turf/Top3,/turf/Corner2,/area)
+"E" = (/turf/Dungeon,/turf/Top3,/area)
+"F" = (/turf/Dungeon,/turf/Top2,/turf/Top3,/turf/Corner3,/area)
+"G" = (/turf/Steel1,/turf/Pull,/area)
+"H" = (/turf/Steel,/turf/Pull,/area)
+"I" = (/turf/Steel2,/turf/Pull,/area)
+"J" = (/turf/Steel,/area)
+"K" = (/turf/Steel,/obj/Death_Trap/Wall_Spike,/turf/Spike2,/area)
+"L" = (/turf/Steel1,/area)
+"M" = (/turf/Steel2,/area)
+"N" = (/turf/Steel1,/obj/Death_Trap/Wall_Spike,/turf/Spike2,/area)
+"O" = (/turf/Steel2,/obj/Death_Trap/Wall_Spike,/turf/Spike2,/area)
+"P" = (/turf/Steel1,/turf/Corner4,/area)
+"Q" = (/turf/Steel,/turf/Corner4,/area)
+"R" = (/turf/Steel2,/turf/Corner4,/area)
+"S" = (/turf/Steel,/turf/Corner6,/turf/Corner7,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaabaaaaacdeaaaaaaaaa
+aabaaaaaaabacfgabaaaaaaa
+aaaaaaaaaaaacfgaaaaaaaaa
+aaaaabaaabaacfgaaabaaaaa
+aaaaaaaaahhbaiaaaaaaaaaa
+aaaababbbjjbbbbbbbbbbcdg
+aaackgblmmnmmmmmommpbcfg
+aaaqfgbrssssssssssstbcfg
+aaacfgbrsussvssswsstbcfg
+aabcfgbrssxsssssssstbcfg
+aaacfgbrsssssyssssstbcfg
+aaacfgbrsssszsssssstbcfg
+aaacigbrsAssssssysstbcfg
+aaaaabbrssBssCssssstbcfg
+aaabaabrssssssxsssstbcfg
+aaaaaabrssssssssssstbaaa
+aaaaaabrssssssssssstbaaa
+aaaaaabrssssssssssstbaaa
+aaaaaabDEEEEEEEEEEEFbaaa
+aaaaaaaGHHHHHHHHHHHIaaaa
+aaaaaaaGJJJJJJKJJJJIaaaa
+aaaaaaaGJJKJJJJJKJJIaaaa
+aaaaaaaLJJJJJJJJJJJMaaaa
+aaaaaaaLJJJJJJJJJJJMaaaa
+aaaackgNJKJJKJJJJKJMaaaa
+aaaacfgLJJJJJJJJJJJMaaaa
+aaaacfgLKJJJJJJKJJJOaaaa
+aaaacfgLJJJJJJJJJJJMaaaa
+aaaacfgLJJJKJJJJKJJMaaaa
+aaaacfgPQQQQQQQQQQQRaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaabaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaabaaaaa
+aaaaabaaaabaababaaaaaaaa
+aaaaaaaaaaaaaaaaackgaaaa
+aaaaaaaabaaaaaaaacfgaaaa
+aaaaaaabaaabaabaaqfgaaaa
+aaaaaaaaaaaaaaaaacfeaaaa
+aaaaabaaaabaaaabaaSaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaabaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaabaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaa
+"}
