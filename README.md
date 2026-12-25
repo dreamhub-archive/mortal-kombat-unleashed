@@ -20,7 +20,7 @@ The world calls itself Mortal Kombat The Demolisher and runs as an alpha.
 | **Contents** | 13 source files · 9 maps · 28 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/mortal-kombat-unleashed
+https://atomixentertainment.org/mortal-kombat-unleashed
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
